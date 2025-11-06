@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Calendar, ChefHat, Pause, Play, Users } from "lucide-react"
+import { ChefHat, Pause, Play, Users } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
 
 export function GalleryFull() {
@@ -31,54 +31,30 @@ export function GalleryFull() {
   const videos = [
     {
       id: 1,
-      title: "Mekanımızı Keşfedin",
-      description: "Ciğerci Mahmut'un sıcak atmosferi ve İstanbul'un en iyi ciğer mekanını görün. Geleneksel lezzetlerimizi sunduğumuz mekanımızı ziyaret edin.",
-      thumbnail: "/grilled-liver-skewers-on-charcoal.jpg",
-      videoSrc: "/videos/cigercimahmutvideo.MP4",
-      category: "Mekan",
+      title: "Etlerimiz Nasıl Hazırlanıyor?",
+      description: "Diyarbakır usulü ciğerlerimiz, özenle seçilmiş taze etlerimizden başlayarak geleneksel yöntemlerle hazırlanır.",
+      thumbnail: "/ethazırlamadıs.png",
+      videoSrc: "/trailercigerciethazırlanıs.mp4",
+      category: "Hazırlık",
     },
     {
       id: 2,
-      title: "Et Hazırlama Süreci",
-      description: "Özenle seçilmiş etlerimizin doğrama ve hazırlanma süreci",
-      thumbnail: "/grilled-liver-skewers-on-charcoal.jpg",
-      videoSrc: "/videos/cigercimahmutvideo2.MP4",
-      category: "Hazırlık",
+      title: "Et Pişirme ve Servis",
+      description: "Etlerimiz geleneksel mangalda özenle pişirilir ve sıcak sıcak servis edilir.",
+      thumbnail: "/dıskapakservis.png",
+      videoSrc: "/etpisirmeservis.mp4",
+      category: "Pişirme",
+    },
+    {
+      id: 3,
+      title: "İstanbul'un En İyi Ciğercisi - Mekanımızı Keşfedin",
+      description: "Ciğerci Mahmut, İstanbul'un kalbinde Fatih'te konumlanmış, 40 yıllık geleneksel lezzetleri sunan bir mekan.",
+      thumbnail: "/dısmekan.png",
+      videoSrc: "/videos/cigercimahmutvideo.MP4",
+      category: "Mekan",
     },
   ]
 
-  const photos = [
-    {
-      src: "/mixed-turkish-grill-platter.jpg",
-      title: "Karışık Türk Izgara Tabağı",
-      description: "Çeşitli kebap ve ciğer çeşitlerimiz",
-    },
-    {
-      src: "/turkish-kebab-varieties.jpg",
-      title: "Kebap Çeşitleri",
-      description: "Zengin kebap çeşitlerimiz",
-    },
-    {
-      src: "/turkish-liver-dishes.jpg",
-      title: "Ciğer Yemekleri",
-      description: "Taze ciğer yemeklerimiz",
-    },
-    {
-      src: "/adana-kebab-on-skewers.jpg",
-      title: "Adana Kebabı",
-      description: "Özel Adana kebabı",
-    },
-    {
-      src: "/grilled-turkish-liver-ci-er-on-plate.jpg",
-      title: "Izgara Ciğer",
-      description: "Geleneksel pişirme yöntemi",
-    },
-    {
-      src: "/turkish-baklava-with-pistachios.jpg",
-      title: "Tatlı Çeşitleri",
-      description: "Geleneksel Türk tatlıları",
-    },
-  ]
 
   const handlePlay = async (index: number) => {
     if (playingVideo !== null && playingVideo !== index) {
@@ -152,7 +128,7 @@ export function GalleryFull() {
 
           <Card className="border-2 hover:border-primary transition-all duration-300 hover:shadow-lg">
             <CardContent className="p-6 text-center">
-              <Calendar className="h-10 w-10 text-primary mx-auto mb-3" />
+              <ChefHat className="h-10 w-10 text-primary mx-auto mb-3" />
               <p className="text-3xl font-bold text-primary mb-1">365</p>
               <p className="text-sm text-muted-foreground">Gün Hizmet</p>
             </CardContent>
@@ -172,7 +148,7 @@ export function GalleryFull() {
                         <>
                           <img
                             src={video.thumbnail}
-                            alt={video.title}
+                            alt={`${video.title} - ${video.description} | Ciğerci Mahmut İstanbul Fatih Galeri`}
                             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                             loading="lazy"
                           />
@@ -246,31 +222,6 @@ export function GalleryFull() {
           </div>
         </div>
 
-        {/* Photos Section */}
-        <div className={`transition-all duration-1000 delay-400 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <h3 className="text-4xl font-serif font-bold text-center mb-12">Fotoğraf Galeri</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {photos.map((photo, index) => (
-              <Card key={index} className="border-2 hover:border-primary transition-all duration-300 hover:shadow-lg overflow-hidden group">
-                <CardContent className="p-0">
-                  <div className="relative aspect-[4/3] overflow-hidden">
-                    <img
-                      src={photo.src}
-                      alt={photo.title}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                      loading="lazy"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    <div className="absolute bottom-0 left-0 right-0 p-4 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
-                      <h4 className="font-semibold text-lg mb-1">{photo.title}</h4>
-                      <p className="text-sm text-white/80">{photo.description}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   )

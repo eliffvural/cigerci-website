@@ -29,7 +29,7 @@ const featuredItems = [
 
 export function MenuPreview() {
   return (
-    <section className="py-20 bg-gradient-to-b from-background via-muted/30 to-background relative overflow-hidden">
+    <section className="py-20 bg-linear-to-b from-background via-muted/30 to-background relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(139,69,19,0.05),transparent_50%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(184,134,11,0.05),transparent_50%)]" />
 
@@ -40,10 +40,10 @@ export function MenuPreview() {
             <span className="text-xs font-semibold text-primary uppercase tracking-wider">Öne Çıkan Lezzetler</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-3">Menümüzden Seçmeler</h2>
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="w-12 h-0.5 bg-gradient-to-r from-transparent to-primary" />
+            <div className="flex items-center justify-center gap-2 mb-4">
+            <div className="w-12 h-0.5 bg-linear-to-r from-transparent to-primary" />
             <div className="w-3 h-3 rotate-45 bg-primary" />
-            <div className="w-12 h-0.5 bg-gradient-to-l from-transparent to-primary" />
+            <div className="w-12 h-0.5 bg-linear-to-l from-transparent to-primary" />
           </div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             En sevilen lezzetlerimizden özenle seçilmiş özel tarifler
@@ -56,7 +56,7 @@ export function MenuPreview() {
               key={index}
               className="group overflow-hidden border-2 border-border hover:border-primary/30 transition-all duration-500 hover:shadow-2xl bg-card relative hover:-translate-y-2"
             >
-              <div className="absolute top-4 right-4 z-20 bg-gradient-to-r from-primary to-accent text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg group-hover:scale-110 transition-transform duration-300">
+              <div className="absolute top-4 right-4 z-20 bg-linear-to-r from-primary to-accent text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg group-hover:scale-110 transition-transform duration-300">
                 {item.badge}
               </div>
 
@@ -66,7 +66,7 @@ export function MenuPreview() {
                   alt={item.name}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute inset-0 shimmer opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
 
@@ -74,7 +74,7 @@ export function MenuPreview() {
                 <h3 className="text-xl font-serif font-bold text-foreground group-hover:text-primary transition-colors">
                   {item.name}
                 </h3>
-                <p className="text-sm text-muted-foreground leading-relaxed min-h-[3rem]">{item.description}</p>
+                <p className="text-sm text-muted-foreground leading-relaxed min-h-12">{item.description}</p>
 
                 <div className="flex items-center justify-between pt-4 border-t border-border/50">
                   <span className="text-xs text-muted-foreground uppercase tracking-wider">Fiyat</span>
@@ -92,12 +92,12 @@ export function MenuPreview() {
           <Button
             asChild
             size="lg"
-            className="bg-gradient-to-r from-primary via-accent to-primary bg-[length:200%_100%] hover:bg-right text-white text-base px-10 py-6 shadow-2xl hover:shadow-primary/50 transition-all duration-500 hover:scale-105 font-semibold group relative overflow-hidden"
+            className="bg-linear-to-r from-primary via-accent to-primary bg-size-[200%_100%] hover:bg-right text-white text-base px-10 py-6 shadow-2xl hover:shadow-primary/50 transition-all duration-500 hover:scale-105 font-semibold group relative overflow-hidden"
           >
             <Link href="/menu" className="flex items-center gap-2">
               <span className="relative z-10">Tüm Menüyü Keşfedin</span>
               <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform relative z-10" />
-              <div className="absolute inset-0 bg-gradient-to-r from-accent to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-linear-to-r from-accent to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </Link>
           </Button>
         </div>

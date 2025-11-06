@@ -159,7 +159,7 @@ export function MenuSection() {
     <section
       ref={sectionRef}
       id="menu"
-      className="py-24 bg-gradient-to-b from-background via-muted/30 to-background relative overflow-hidden"
+      className="py-24 bg-linear-to-b from-background via-muted/30 to-background relative overflow-hidden"
     >
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent rounded-full blur-3xl" />
@@ -172,11 +172,11 @@ export function MenuSection() {
             <Utensils className="w-10 h-10 text-primary" />
           </div>
           <h2 className="text-5xl md:text-6xl font-serif font-bold mb-4 hover:scale-105 transition-transform duration-300">
-            <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
               Menümüz
             </span>
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-transparent via-secondary to-transparent mx-auto mb-6 animate-pulse"></div>
+          <div className="w-24 h-1 bg-linear-to-r from-transparent via-secondary to-transparent mx-auto mb-6 animate-pulse"></div>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Geleneksel yöntemlerle hazırlanan, en kaliteli malzemelerle sunulan otantik Türk lezzetleri
           </p>
@@ -199,11 +199,11 @@ export function MenuSection() {
                 {/* Category Header */}
                 <div className="text-center mb-12">
                   <div className="inline-flex items-center gap-4 mb-4">
-                    <div className="w-16 h-0.5 bg-gradient-to-r from-transparent to-primary" />
+                    <div className="w-16 h-0.5 bg-linear-to-r from-transparent to-primary" />
                     <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
                       <Icon className="w-8 h-8 text-primary" />
                     </div>
-                    <div className="w-16 h-0.5 bg-gradient-to-l from-transparent to-primary" />
+                    <div className="w-16 h-0.5 bg-linear-to-l from-transparent to-primary" />
                   </div>
                   <h3 className="text-4xl md:text-5xl font-serif font-bold text-foreground">{category.name}</h3>
                 </div>
@@ -224,10 +224,11 @@ export function MenuSection() {
                           <div className="relative w-full h-64 overflow-hidden">
                             <img
                               src={item.image || "/placeholder.svg"}
-                              alt={item.name}
+                              alt={`${item.name} - ${item.description} | Ciğerci Mahmut İstanbul Fatih`}
                               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                              loading="lazy"
                             />
-                            <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-black/40 group-hover:to-black/60 transition-all duration-500" />
+                            <div className="absolute inset-0 bg-linear-to-br from-transparent via-transparent to-black/40 group-hover:to-black/60 transition-all duration-500" />
                             <div className="absolute top-4 right-4 w-12 h-12 rounded-full bg-primary/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                               <Utensils className="w-6 h-6 text-white" />
                             </div>

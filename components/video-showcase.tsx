@@ -86,14 +86,14 @@ export function VideoShowcase({ id, title, description, thumbnail, videoSrc, the
         </div>
 
         <div
-          className={`max-w-7xl mx-auto transition-all duration-1000 delay-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+          className={`w-full mx-auto transition-all duration-1000 delay-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
         >
-          <div className="relative aspect-video bg-muted rounded-3xl overflow-hidden shadow-2xl group">
+          <div className="relative aspect-video bg-black overflow-hidden group">
             {!isPlaying ? (
               <>
                 <img
                   src={thumbnail}
-                  alt={title}
+                  alt={`${title} - ${description} | Ciğerci Mahmut İstanbul Fatih`}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   loading="lazy"
                   onError={(e) => {
@@ -148,9 +148,8 @@ export function VideoShowcase({ id, title, description, thumbnail, videoSrc, the
                       })
                     }
                   }}
-                  className="w-full h-full"
+                  className="w-full h-full object-contain"
                   poster={thumbnail}
-                  style={{ maxWidth: '100%', height: 'auto' }}
                 >
                   <source src={videoSrc} type="video/mp4" />
                   Tarayıcınız video oynatmayı desteklemiyor.

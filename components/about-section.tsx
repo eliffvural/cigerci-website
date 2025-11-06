@@ -73,8 +73,9 @@ export function AboutSection() {
           <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl group">
             <img
               src="/hakkında1.avif"
-              alt="Mahmut Usta"
+              alt="Mahmut Usta - İstanbul'un en iyi ciğercisi, 40 yıllık tecrübe, geleneksel ciğer ustası"
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
             <div className="absolute bottom-6 left-6 text-white">
@@ -170,9 +171,10 @@ export function AboutSection() {
           </div>
           <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl group order-1 md:order-2">
             <img
-              src="/traditional-turkish-charcoal-grill-with-meat.jpg"
-              alt="Geleneksel pişirme"
+              src="/dıskapakservis.png"
+              alt="Geleneksel mangal pişirme - Ciğerci Mahmut İstanbul Fatih'te kömür ateşinde ciğer ve kebap pişirme"
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
             <div className="absolute bottom-6 left-6 text-white">

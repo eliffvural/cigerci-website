@@ -41,7 +41,13 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-3 group relative">
             <div className="absolute -inset-2 bg-gradient-to-r from-primary/20 to-accent/20 rounded-lg opacity-0 group-hover:opacity-100 blur transition-all duration-500" />
             <div className="relative h-20 w-48 transition-transform duration-300 group-hover:scale-105">
-              <Image src="/cigercilogo2.png" alt="Ciğerci Mahmut Logo" fill className="object-contain" priority />
+              <Image 
+                src="/cigercilogo2.png" 
+                alt="Ciğerci Mahmut Logo - İstanbul'un En İyi Ciğercisi Fatih Haseki" 
+                fill 
+                className="object-contain" 
+                priority 
+              />
             </div>
           </Link>
 

@@ -21,11 +21,11 @@ export function Footer() {
   ]
 
   const services = [
-    "Kebap Çeşitleri",
-    "Ciğer Yemekleri",
-    "Geleneksel Lezzetler",
-    "Tatlı Çeşitleri",
-    "İçecekler",
+    { name: "Kebap Çeşitleri", href: "/menu" },
+    { name: "Ciğer Yemekleri", href: "/menu" },
+    { name: "Geleneksel Lezzetler", href: "/menu" },
+    { name: "Tatlı Çeşitleri", href: "/menu" },
+    { name: "İçecekler", href: "/menu" },
   ]
 
   return (
@@ -43,11 +43,17 @@ export function Footer() {
           <div className={`transition-all duration-1000 ${mounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
             <Link href="/" className="inline-block mb-6 group">
               <div className="relative h-20 w-48 transition-transform duration-300 group-hover:scale-105">
-                <Image src="/cigercilogo2.png" alt="Ciğerci Mahmut Logo" fill className="object-contain" />
+                <Image 
+                  src="/cigercilogo2.png" 
+                  alt="Ciğerci Mahmut Logo - İstanbul'un En İyi Ciğercisi Fatih Haseki" 
+                  fill 
+                  className="object-contain"
+                  priority={false}
+                />
               </div>
             </Link>
             <p className="text-white/70 leading-relaxed mb-6">
-              1979 yılında Diyarbakır'da başlayan hikayemiz, bugün İstanbul Fatih'te geleneksel ciğer ve kebap lezzetlerini en kaliteli malzemelerle sunuyoruz.
+              Diyarbakır'da başlayan hikayemiz, bugün İstanbul Fatih Haseki'de geleneksel ciğer ve kebap lezzetlerini en kaliteli malzemelerle sunuyoruz. İstanbul'un en iyi ciğercisi olarak, Diyarbakır usulü ciğer, Adana kebabı ve Urfa kebabı ile hizmet veriyoruz.
             </p>
             <div className="flex gap-3">
               <a
@@ -104,10 +110,13 @@ export function Footer() {
             <ul className="space-y-3">
               {services.map((service, index) => (
                 <li key={index}>
-                  <span className="text-white/70 hover:text-primary transition-colors duration-300 flex items-center gap-2 group cursor-pointer">
+                  <Link
+                    href={service.href}
+                    className="text-white/70 hover:text-primary transition-colors duration-300 flex items-center gap-2 group"
+                  >
                     <span className="w-1.5 h-1.5 rounded-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"></span>
-                    {service}
-                  </span>
+                    {service.name}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -138,8 +147,8 @@ export function Footer() {
               <div className="flex items-start gap-3 group">
                 <Mail className="h-5 w-5 text-primary mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform" />
                 <div>
-                  <a href="mailto:info@cigercimahmut.com" className="text-white/70 hover:text-primary transition-colors text-sm">
-                    info@cigercimahmut.com
+                  <a href="mailto:info@cigercimahmutistanbul.com" className="text-white/70 hover:text-primary transition-colors text-sm">
+                    info@cigercimahmutistanbul.com
                   </a>
                 </div>
               </div>

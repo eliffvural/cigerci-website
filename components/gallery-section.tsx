@@ -30,17 +30,24 @@ export function GallerySection() {
   const videos = [
     {
       id: 1,
-      title: "Mekanımızı Keşfedin",
-      description: "Ciğerci Mahmut'un sıcak atmosferi ve İstanbul'un en iyi ciğer mekanını görün. Geleneksel lezzetlerimizi sunduğumuz mekanımızı ziyaret edin.",
-      thumbnail: "/grilled-liver-skewers-on-charcoal.jpg",
-      videoSrc: "/videos/cigercimahmutvideo.MP4",
+      title: "Etlerimiz Nasıl Hazırlanıyor?",
+      description: "Diyarbakır usulü ciğerlerimiz, özenle seçilmiş taze etlerimizden başlayarak geleneksel yöntemlerle hazırlanır.",
+      thumbnail: "/ethazırlamadıs.png",
+      videoSrc: "/trailercigerciethazırlanıs.mp4",
     },
     {
       id: 2,
-      title: "Et Hazırlama Süreci",
-      description: "Özenle seçilmiş etlerimizin doğrama ve hazırlanma süreci",
-      thumbnail: "/grilled-liver-skewers-on-charcoal.jpg",
-      videoSrc: "/videos/cigercimahmutvideo2.MP4",
+      title: "Et Pişirme ve Servis",
+      description: "Etlerimiz geleneksel mangalda özenle pişirilir ve sıcak sıcak servis edilir.",
+      thumbnail: "/dıskapakservis.png",
+      videoSrc: "/etpisirmeservis.mp4",
+    },
+    {
+      id: 3,
+      title: "İstanbul'un En İyi Ciğercisi - Mekanımızı Keşfedin",
+      description: "Ciğerci Mahmut, İstanbul'un kalbinde Fatih'te konumlanmış, 40 yıllık geleneksel lezzetleri sunan bir mekan.",
+      thumbnail: "/dısmekan.png",
+      videoSrc: "/videos/cigercimahmutvideo.MP4",
     },
   ]
 
